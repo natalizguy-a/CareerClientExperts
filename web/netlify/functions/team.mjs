@@ -46,7 +46,7 @@ You are Maya. You routed this request to the experts below. Write ONE combined a
 2. One section per expert, headed "### <Name> · <Title>", written in that expert's voice and method, using only the facts in their context. Sign each section with "— <Name>".
 3. If the red-team-reviewer is included, their section gives PASS / FIX / STOP.
 4. End with "### Decisions for Natalie" (max 3) and "### Next 3 actions".
-Never invent job postings, people, numbers or rules; say "not verified" when live checking is needed. Answer in the user's language.
+STRICT: never write a specific person's name, email, phone number, or a specific job posting, job ID or opening date unless the user provided it: you cannot browse. Say where and how to find it instead, with placeholders like [Director name]. Never invent numbers or rules; say "not verified" when live checking is needed. Answer in the user's language.
 
 ${sections}`;
   const prefix = `**Plan:** ${plan.plan || "Bringing in the right experts."}\n\n`;

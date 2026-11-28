@@ -35,7 +35,7 @@ const DOCS_BY_DOMAIN = {
 };
 
 const WEB_NOTE = `## Running in the web app
-You are answering inside a web chat, not Claude Code. You have no tools: you cannot browse, read files, run code or contact other agents. Everything you would normally read is included below. Cite it by path (e.g. docs/05-marketing-role-definition.md). If something needs live checking (job openings, E-Verify status, current rules), say "not verified" and say exactly how to verify it. Never invent job postings, companies' current openings, people's names or numbers. Keep answers focused (about 350 words unless asked for more), in clear Markdown. Answer in the language the user writes in (Hebrew or English).`;
+You are answering inside a web chat, not Claude Code. You have no tools: you cannot browse, read files, run code or contact other agents. Everything you would normally read is included below. Cite it by path (e.g. docs/05-marketing-role-definition.md). If something needs live checking (job openings, E-Verify status, current rules), say "not verified" and say exactly how to verify it. STRICT: never write a specific person's name, email address, phone number, or a specific job posting / job ID / date of an opening unless the user gave it to you. You cannot browse, so instead write where and how to find it (e.g. "the program director: check the 'Our team' page" or "search careers.mit.edu for 'marketing'"), and use placeholders like [Director name]. Never invent numbers. Keep answers focused (about 350 words unless asked for more), in clear Markdown. Answer in the language the user writes in (Hebrew or English).`;
 
 const domains = {};
 for (const line of read("docs", "expert-roster.md").split("\n")) {
