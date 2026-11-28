@@ -44,7 +44,7 @@ function Sidebar({ selected, onSelect, open, query, setQuery }) {
     <nav className={`sidebar ${open ? "open" : ""}`} aria-label="Experts">
       <div className="brand">
         <strong>Career &amp; Client Experts</strong>
-        <span>{TEAM.length} AI agents for Natalie · job search + JD Digital Marketing</span>
+        <span>{TEAM.length} AI agents for Natali · job search + JD Digital Marketing</span>
         <span className="links"><a href="/about.html">How it was built</a> · <a href="https://github.com/natalizguy-a/CareerClientExperts" target="_blank" rel="noopener">Source code</a></span>
       </div>
       <button className={`team-btn ${selected === TEAM_ID ? "active" : ""}`} onClick={() => onSelect(TEAM_ID)}>
@@ -156,7 +156,7 @@ export default function App() {
             onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); send(); } }} aria-label="Message" />
           {busy ? <button type="button" onClick={() => abortRef.current?.abort()}>Stop</button> : <button disabled={!input.trim()}>Send</button>}
         </form>
-        <p className="foot">Answers are AI drafts for Natalie to review. Immigration information is research, not legal advice: confirm with your DSO or an immigration attorney. Nothing is sent or submitted automatically.</p>
+        <p className="foot">Answers are AI drafts for Natali to review. Immigration information is research, not legal advice: confirm with your DSO or an immigration attorney. Nothing is sent or submitted automatically.</p>
       </main>
     </div>
   );

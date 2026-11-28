@@ -8,7 +8,7 @@ globalThis.fetch = async (url, init) => {
   if (!body.stream) {
     return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ plan: "Bringing in Esther and Noa.", experts: [{ agent: "visa-sponsorship-analyst", brief: "visa" }, { agent: "cap-exempt-employer-scout", brief: "list" }, { agent: "not-a-real-agent", brief: "x" }], red_team: true }) } }] }), { status: 200 });
   }
-  const sse = ['data: {"choices":[{"delta":{"content":"Hello "}}]}', 'data: {"choices":[{"delta":{"content":"Natalie"}}]}', "data: [DONE]", ""].join("\n");
+  const sse = ['data: {"choices":[{"delta":{"content":"Hello "}}]}', 'data: {"choices":[{"delta":{"content":"Natali"}}]}', "data: [DONE]", ""].join("\n");
   return new Response(sse, { status: 200 });
 };
 const chat = (await import("../netlify/functions/chat.mjs")).default;
@@ -16,7 +16,7 @@ const team = (await import("../netlify/functions/team.mjs")).default;
 const post = (b) => new Request("http://x/api", { method: "POST", body: JSON.stringify(b) });
 
 let r = await chat(post({ agent: "resume-tailor", messages: [{ role: "user", content: "hi" }] }));
-assert.equal(await r.text(), "Hello Natalie");
+assert.equal(await r.text(), "Hello Natali");
 assert.equal(calls[0].model, "openai/gpt-oss-120b");
 assert.ok(calls[0].messages[0].content.includes("Rebecca"));
 

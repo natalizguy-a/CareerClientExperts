@@ -1,6 +1,6 @@
 # 06 · Referral strategy
 
-Referred candidates are far more likely to get interviews than cold applicants, so **the job search starts from referrals, not from job boards**: first list who can refer Natalie, then find jobs at their companies, then find more companies similar to the ones where referrals exist.
+Referred candidates are far more likely to get interviews than cold applicants, so **the job search starts from referrals, not from job boards**: first list who can refer Natali, then find jobs at their companies, then find more companies similar to the ones where referrals exist.
 
 ## The referral pipeline (referral-network-mapper → marketing-job-matcher → referral-outreach-writer)
 
@@ -11,7 +11,7 @@ Referred candidates are far more likely to get interviews than cold applicants, 
 4. **Grow new referral lists every week** from:
    - Israeli professionals in Massachusetts (Israeli tech meetups, Israeli-American business groups, Hebrew-speaking Facebook groups in Boston).
    - FAU alumni in Boston / NYC (LinkedIn alumni tool).
-   - People Natalie worked with through JD Digital Marketing clients.
+   - People Natali worked with through JD Digital Marketing clients.
    - Marketing leaders at target companies who post on LinkedIn (engage first, ask later).
 5. **Ask in the right order:** warm conversation → ask for advice → ask for a referral to a **specific job ID**.
 
@@ -27,9 +27,9 @@ Strong relationship +4 · works in marketing or the hiring team +3 · at a cap-e
 
 ## Privacy rule
 
-This repository is public. **Real names and contact details stay out of it.** Natalie keeps `referral-list.csv` in a private place (a private GitHub repo, or her own computer) and pastes the relevant rows into a chat when she needs help.
+This repository is public. **Real names and contact details stay out of it.** Natali keeps `referral-list.csv` in a private place (a private GitHub repo, or her own computer) and pastes the relevant rows into a chat when she needs help.
 
 ## Sources
 
 - LinkedIn alumni tool and LinkedIn Help on referrals: https://www.linkedin.com/help/linkedin (read 2026-11-27).
-- Natalie's process brief, 2026-11-27 (decision-log.md).
+- Natali's process brief, 2026-11-27 (decision-log.md).

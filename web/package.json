@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Chat with Natalie's 27-agent career + JD client team. AI calls run in Netlify Functions on the free Groq API.",
+  "description": "Chat with Natali's 27-agent career + JD client team. AI calls run in Netlify Functions on the free Groq API.",
   "scripts": {
     "team": "node scripts/build-team.mjs",
     "dev": "npm run team && vite",

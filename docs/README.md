@@ -2,7 +2,7 @@
 
 This folder is the shared context for the expert agent team in `.claude/agents/`. Every agent reads the files that match its job before answering. Each file ends with its sources; `13-sources.md` collects all of them.
 
-**The mission, in one sentence:** help Natalie (M.S. Business Analytics, FAU, December 2026; founder of JD Digital Marketing; based in Cambridge, MA) land a marketing role at a hi-tech company or an H-1B cap-exempt employer in the Cambridge / Boston area that supports OPT, STEM OPT and a path to H-1B, and at the same time win marketing projects for JD Digital Marketing from startups, tech companies, education programs and local businesses.
+**The mission, in one sentence:** help Natali (M.S. Business Analytics, FAU, December 2026; founder of JD Digital Marketing; based in Cambridge, MA) land a marketing role at a hi-tech company or an H-1B cap-exempt employer in the Cambridge / Boston area that supports OPT, STEM OPT and a path to H-1B, and at the same time win marketing projects for JD Digital Marketing from startups, tech companies, education programs and local businesses.
 
 | # | File | What it covers |
 |---|---|---|
@@ -19,7 +19,7 @@ This folder is the shared context for the expert agent team in `.claude/agents/`
 | 11 | [11-offers-and-pricing.md](11-offers-and-pricing.md) | Project offers JD can start "tomorrow", packaging and pricing logic |
 | 12 | [12-compliance-and-ethics.md](12-compliance-and-ethics.md) | Rules the team never breaks: work-authorization limits, anti-spam, platform terms, privacy |
 | 13 | [13-sources.md](13-sources.md) | Every source used, with the date it was read |
-| — | [decision-log.md](decision-log.md) | Decisions Natalie made and their dates |
+| — | [decision-log.md](decision-log.md) | Decisions Natali made and their dates |
 | — | [expert-roster.md](expert-roster.md) | The team: every agent, its job and its shared skills |
 | — | [agent-brains.md](agent-brains.md) | Every agent's model, name, personality and knowledge folder |
 | — | [how-to-talk-to-your-experts.md](how-to-talk-to-your-experts.md) | Example prompts for every expert |

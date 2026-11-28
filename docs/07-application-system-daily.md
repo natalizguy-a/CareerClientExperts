@@ -1,6 +1,6 @@
 # 07 · The daily application sprint
 
-Natalie's target: **every morning, ~100 relevant hi-tech / startup marketing jobs and ~100 relevant cap-exempt marketing jobs**, ready to apply. The team prepares; she reviews and submits.
+Natali's target: **every morning, ~100 relevant hi-tech / startup marketing jobs and ~100 relevant cap-exempt marketing jobs**, ready to apply. The team prepares; she reviews and submits.
 
 ## The night before (agents)
 
@@ -21,9 +21,9 @@ Natalie's target: **every morning, ~100 relevant hi-tech / startup marketing job
 | **B** | Score 65–79 | Tailored resume (summary + top bullets) + short cover letter | ~60–80 jobs |
 | **C** | Score 50–64 | One of 4 base resume versions (growth, digital / performance, content / social, higher-ed communications) | the rest |
 
-> Reality check from the team: 200 submissions a day is a very high volume. The pipeline manager always fills Tier A first, and reports response rates by tier every week, so Natalie can shift time to what actually produces interviews.
+> Reality check from the team: 200 submissions a day is a very high volume. The pipeline manager always fills Tier A first, and reports response rates by tier every week, so Natali can shift time to what actually produces interviews.
 
-## The morning (Natalie, ~3 hours)
+## The morning (Natali, ~3 hours)
 
 1. **8:00–8:30:** send the referral asks for Tier A (referral-outreach-writer drafted them).
 2. **8:30–10:30:** apply to Tier A, then Tier B, in score order. Mark each row "Applied" with the date.
@@ -40,5 +40,5 @@ Applications by tier and track → response rate → interview rate; referral as
 
 ## Sources
 
-- Team process design from Natalie's brief, 2026-11-27 (decision-log.md).
-- The interview-rate and referral-rate measures are tracked from Natalie's own data, not assumed.
+- Team process design from Natali's brief, 2026-11-27 (decision-log.md).
+- The interview-rate and referral-rate measures are tracked from Natali's own data, not assumed.

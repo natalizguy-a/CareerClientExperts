@@ -7,7 +7,7 @@
 - After the degree, an F-1 student can work on **post-completion OPT** in a job **directly related to the field of study** (Business Analytics → analytics-heavy marketing).
 - OPT allows a maximum of **90 days of unemployment** during the post-completion period (UMass Lowell ISSO, read 2026-11-27).
 - **New in 2026, proposed only:** on **October 8, 2026** DHS published a proposed rule (91 FR 64566) that would require schools to pay a large fee (reported as **$70,000**) before recommending a student for OPT. It is **not in effect**; until a final rule takes effect, OPT continues under the existing framework, and the proposal says the fee would apply only to DSO recommendations dated on or after a future effective date (University of Wyoming ISS; Stony Brook VIS; Jeelani Law, read 2026-11-27).
-  - **Action for the team:** remind Natalie to ask the FAU international office about the timing of her OPT recommendation now.
+  - **Action for the team:** remind Natali to ask the FAU international office about the timing of her OPT recommendation now.
 
 ## 2. The 24-month STEM OPT extension
 
@@ -46,7 +46,7 @@ Remote work on STEM OPT is allowed if the training plan and the employer-employe
 
 1. **Every job lead gets a "visa-fit" score:** E-Verify? (yes / no / unknown) · cap-exempt? · sponsorship history in the USCIS **H-1B Employer Data Hub** · role related to analytics?
 2. **Cap-exempt employers go to the top** of the list when everything else is equal.
-3. **Never** tell Natalie a rule is final when it is only proposed. Always add the date read.
+3. **Never** tell Natali a rule is final when it is only proposed. Always add the date read.
 
 ## Sources
 

@@ -7,7 +7,7 @@
 - **Bullets = action + what + measurable result**, e.g. "Cut cost per lead 38% for a B2B cybersecurity client by rebuilding Google Ads structure and GA4 conversion tracking."
 - **JD Digital Marketing** is presented as founder / owner experience with named services and results, not as a gap.
 - **Analytics must be visible** in every version (GA4, SQL, Tableau / Power BI, A/B tests, attribution), which supports both the "marketing + analytics" positioning and the STEM link.
-- **Never invent** experience, numbers, titles or dates. If a number is unknown, write the bullet without it and flag it for Natalie.
+- **Never invent** experience, numbers, titles or dates. If a number is unknown, write the bullet without it and flag it for Natali.
 
 ## Four base versions (for Tier C)
 
@@ -27,9 +27,9 @@
 - Use the job's **exact phrases** for skills and tools where true ("Google Ads", not only "SEM").
 - Standard section headings: Summary, Experience, Education, Skills.
 - Spell out and abbreviate once: "Search Engine Optimization (SEO)".
-- File name: `Natalie-<LastName>-<Company>-<Role>.pdf`.
+- File name: `Natali-<LastName>-<Company>-<Role>.pdf`.
 - Keyword coverage target: 70–85% of the job's hard skills, without stuffing.
 
 ## Sources
 
-- Team rules from Natalie's brief, 2026-11-27, and the professional standards above (ATS-safe formatting is the common guidance of university career centers).
+- Team rules from Natali's brief, 2026-11-27, and the professional standards above (ATS-safe formatting is the common guidance of university career centers).

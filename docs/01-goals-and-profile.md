@@ -30,13 +30,13 @@ The two goals run in parallel and feed each other: a company that posts a market
 
 Marketing roles only. **No product marketing. No pure analyst roles.** Analytics must appear in the job description (it supports the STEM OPT "directly related to the degree" requirement). Full definition: `05-marketing-role-definition.md`.
 
-## Daily rhythm Natalie asked for
+## Daily rhythm Natali asked for
 
 - Each **morning**: a ready list of ~100 relevant hi-tech / startup marketing jobs and ~100 relevant cap-exempt marketing jobs (universities, hospitals, research institutes), each with a tailored resume and cover letter, the referral to ask, and the order to apply in.
 - In parallel: a ready list of JD Digital Marketing prospects with the right decision-maker and a first message, Cambridge first.
 
-The agents **prepare**; Natalie **submits and sends**. Nothing is submitted or sent automatically (see `12-compliance-and-ethics.md`).
+The agents **prepare**; Natali **submits and sends**. Nothing is submitted or sent automatically (see `12-compliance-and-ethics.md`).
 
 ## Sources
 
-- Natalie's own brief to the team, November 27, 2026 (decision-log.md).
+- Natali's own brief to the team, November 27, 2026 (decision-log.md).

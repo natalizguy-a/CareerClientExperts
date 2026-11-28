@@ -1,11 +1,11 @@
 ---
 name: marketing-role-filter
-description: Apply Natalie's marketing-only role rules.
+description: Apply Natali's marketing-only role rules.
 ---
 
 # marketing-role-filter
 
-Apply Natalie's marketing-only role rules.
+Apply Natali's marketing-only role rules.
 
 ## Steps
 

@@ -28,4 +28,4 @@ A team of expert AI agents built in Claude Code for two real goals:
 
 Claude Code (Opus 5.5, medium effort) · GitHub · Netlify · Groq (free tier). Process: Dr. Ernesto Lee's "Build Synthetic Employees" guide.
 
-> The team prepares; Natalie decides, applies and sends. Immigration content is research with sources and dates, not legal advice.
+> The team prepares; Natali decides, applies and sends. Immigration content is research with sources and dates, not legal advice.

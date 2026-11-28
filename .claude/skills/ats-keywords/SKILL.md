@@ -9,7 +9,7 @@ Check keyword coverage and ATS-safe formatting.
 
 ## Steps
 
-List the job's hard skills → mark which are true for Natalie and present / missing in the resume → target 70–85% coverage → check headings, no tables / columns, file name. Source: docs/08.
+List the job's hard skills → mark which are true for Natali and present / missing in the resume → target 70–85% coverage → check headings, no tables / columns, file name. Source: docs/08.
 
 ## Used by
 

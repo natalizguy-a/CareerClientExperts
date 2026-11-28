@@ -1,11 +1,11 @@
 ---
 name: critical-review
-description: Review work before Natalie acts on it.
+description: Review work before Natali acts on it.
 ---
 
 # critical-review
 
-Review work before Natalie acts on it.
+Review work before Natali acts on it.
 
 ## Steps
 

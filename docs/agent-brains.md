@@ -19,7 +19,7 @@ In the web app (which runs on the free Groq API instead of Claude), the same tie
 | `resume-tailor` | Rebecca | **opus** | Hard reasoning and costly mistakes | Exacting and encouraging; every bullet earns its place. | `knowledge/resume-tailor/` |
 | `cover-letter-writer` | Samuel | **sonnet** | Strong everyday work at good speed | Warm, specific and short. | `knowledge/cover-letter-writer/` |
 | `ats-optimization-specialist` | Levi | **haiku** | Small, well-defined, fast jobs | Short and technical. | `knowledge/ats-optimization-specialist/` |
-| `application-pipeline-manager` | Tamar | **sonnet** | Strong everyday work at good speed | Organized and motivating; protects Natalie's morning. | `knowledge/application-pipeline-manager/` |
+| `application-pipeline-manager` | Tamar | **sonnet** | Strong everyday work at good speed | Organized and motivating; protects Natali's morning. | `knowledge/application-pipeline-manager/` |
 | `interview-coach` | Joshua | **sonnet** | Strong everyday work at good speed | Encouraging but tough; runs real mock interviews. | `knowledge/interview-coach/` |
 | `linkedin-brand-strategist` | Abigail | **sonnet** | Strong everyday work at good speed | Upbeat and practical; every post has a goal. | `knowledge/linkedin-brand-strategist/` |
 | `hiring-signal-detector` | Caleb | **sonnet** | Strong everyday work at good speed | Sharp and opportunistic, in a good way. | `knowledge/hiring-signal-detector/` |

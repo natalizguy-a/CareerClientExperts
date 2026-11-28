@@ -11,7 +11,7 @@ Each offer is a fixed-scope, fixed-time project, easy to say yes to. The offer-p
 | **Local visibility package** | Local businesses | Google Business Profile, reviews plan, local search ads, monthly posts | Monthly | Monthly retainer |
 | **Analytics & dashboard setup** | Any client with data chaos | GA4, conversion tracking, Looker Studio / Power BI dashboard | 2–3 weeks | Fixed project fee |
 
-**Pricing rule:** the team never invents market prices. Natalie sets her rates; the agents only calculate a quote from her rate card (kept private) and the scope.
+**Pricing rule:** the team never invents market prices. Natali sets her rates; the agents only calculate a quote from her rate card (kept private) and the scope.
 
 ## The proposal one-pager
 
@@ -19,4 +19,4 @@ Problem (what we saw) → Plan (3 steps) → What you get (deliverables, dates) 
 
 ## Sources
 
-- JD Digital Marketing service lines from Natalie's profile; offer formats designed by the team, 2026-11-27 (decision-log.md).
+- JD Digital Marketing service lines from Natali's profile; offer formats designed by the team, 2026-11-27 (decision-log.md).

@@ -26,7 +26,7 @@ Finding them: the organization's team / about page, LinkedIn company "People" ta
 
 - Personal, specific, short. No fake familiarity, no false urgency.
 - **CAN-SPAM** for commercial email: honest subject line, real sender identity, a physical postal address and an easy opt-out, honored promptly.
-- No automation of LinkedIn messages (it breaks LinkedIn's User Agreement); Natalie sends manually.
+- No automation of LinkedIn messages (it breaks LinkedIn's User Agreement); Natali sends manually.
 
 ## Sources
 

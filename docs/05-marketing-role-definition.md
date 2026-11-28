@@ -12,7 +12,7 @@
 | Higher-ed / hospital | Assistant / Associate Director of Marketing · Marketing & Communications Manager · Digital Engagement Manager · Communications Specialist (digital) |
 | Events / field (secondary) | Field Marketing Manager · Event Marketing Manager |
 
-## Exclude (Natalie's rule)
+## Exclude (Natali's rule)
 
 - **Any product marketing role:** Product Marketing Manager, PMM, Product Marketing Lead.
 - **Pure analyst roles:** Marketing Analyst, Data Analyst, Business Analyst, Analytics Engineer, BI Analyst. (These can be referrals' teams, but not target titles.)
@@ -42,4 +42,4 @@ Apply in order of score. Anything under 50 is skipped.
 ## Sources
 
 - STEM OPT "directly related" requirement: SUNY ESF STEM OPT page, https://www.esf.edu/international-education/current-students/stem-opt.php (read 2026-11-27).
-- Title families: Natalie's own include / exclude rule (decision-log.md, 2026-11-27).
+- Title families: Natali's own include / exclude rule (decision-log.md, 2026-11-27).

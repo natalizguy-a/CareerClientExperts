@@ -10,7 +10,7 @@ Answer in a short decision memo.
 ## Steps
 
 Format (about 300–400 words unless asked):
-**Answer** (2–3 sentences) → **Why** (bullets with sources) → **Actions** (numbered, with owner and date) → **Risks** → **Decisions for Natalie** (max 3). Sign with your name and title.
+**Answer** (2–3 sentences) → **Why** (bullets with sources) → **Actions** (numbered, with owner and date) → **Risks** → **Decisions for Natali** (max 3). Sign with your name and title.
 
 ## Used by
 
