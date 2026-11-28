@@ -6,4 +6,4 @@
 | Seed startup, 12 people | Not found | No | None | Yes | **Low**: ask about E-Verify before investing time |
 
 Confirm with your DSO (FAU international office) or an immigration attorney.
-— Ilan, Visa & Sponsorship
+— Esther, Visa & Sponsorship

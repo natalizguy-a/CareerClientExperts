@@ -12,7 +12,7 @@ A team of expert AI agents built in Claude Code for two real goals:
 | Path | What |
 |---|---|
 | `docs/` | The research pack (start at `docs/README.md`), the roster, the brains table, example prompts, decision log |
-| `.claude/agents/` | 27 Claude Code subagents, including the **orchestrator** (Maya) and the **agent-builder** meta agent (Theo) |
+| `.claude/agents/` | 27 Claude Code subagents, including the **orchestrator** (Miriam) and the **agent-builder** meta agent (Nathan) |
 | `.claude/skills/` | 25 shared skills, wired to agents with `skills:` |
 | `knowledge/<agent>/` | Each agent's own sourced notes (`docs/`) and worked examples (`examples/`) |
 | `templates/` | Empty trackers to copy somewhere private (jobs, referrals, prospects) |

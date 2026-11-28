@@ -18,7 +18,7 @@ ol li{margin:6px 0}a{color:#0a84ff}table{border-collapse:collapse;width:100%;fon
 <li><b>Research first.</b> Claude researched the use case from primary sources (DHS, USCIS, E-Verify, Federal Register, Mass.gov, university international offices) and saved it in <code>docs/</code>: one file per topic plus a README index.</li>
 <li><b>Decide the roles.</b> An expert roster with a one-line job for each agent and the skills they share: <code>docs/expert-roster.md</code>.</li>
 <li><b>Build the agents and skills.</b> 27 project subagents in <code>.claude/agents/</code> and 25 shared skills in <code>.claude/skills/</code>, built from the official Claude Code docs on subagents and skills, plus a <code>CLAUDE.md</code> that explains the team.</li>
-<li><b>An orchestrator and a meta agent.</b> Maya (orchestrator) plans work in waves and runs experts in parallel; Theo (agent-builder) builds and improves the agents.</li>
+<li><b>An orchestrator and a meta agent.</b> Miriam (orchestrator) plans work in waves and runs experts in parallel; Nathan (agent-builder) builds and improves the agents.</li>
 <li><b>Knowledge for every agent.</b> <code>knowledge/&lt;agent&gt;/docs</code> (sourced notes) and <code>examples/</code> (worked examples). Every agent reads its folder before answering.</li>
 <li><b>Brains and personalities.</b> opus for hard reasoning and costly mistakes, sonnet for everyday work, haiku for small jobs, plus a name and a voice for each: <code>docs/agent-brains.md</code>.</li>
 <li><b>Example prompts.</b> <code>docs/how-to-talk-to-your-experts.md</code>.</li>

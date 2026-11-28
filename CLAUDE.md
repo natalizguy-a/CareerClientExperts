@@ -15,7 +15,7 @@ This repository is a team of **27 expert AI agents** (Claude Code project subage
 
 ## How work flows
 
-1. **Talk to the orchestrator** (`@agent-orchestrator`, "Maya"). She is the only agent Natalie needs to talk to.
+1. **Talk to the orchestrator** (`@agent-orchestrator`, "Miriam"). She is the only agent Natalie needs to talk to.
 2. The orchestrator plans the work in **waves** and **runs independent experts in parallel**: every expert whose inputs are ready starts at the same time. She only waits when one expert needs another's output.
 3. **Agents hand work to each other through the orchestrator**, using `HANDOFF → <agent>: …` lines. Experts never call each other directly.
 4. Anything about immigration status, money, contracts or messages to real people goes to the **red-team-reviewer** before Natalie sees it.

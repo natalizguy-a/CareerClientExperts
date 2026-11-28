@@ -6,7 +6,7 @@ globalThis.fetch = async (url, init) => {
   const body = JSON.parse(init.body);
   calls.push(body);
   if (!body.stream) {
-    return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ plan: "Bringing in Ilan and Noa.", experts: [{ agent: "visa-sponsorship-analyst", brief: "visa" }, { agent: "cap-exempt-employer-scout", brief: "list" }, { agent: "not-a-real-agent", brief: "x" }], red_team: true }) } }] }), { status: 200 });
+    return new Response(JSON.stringify({ choices: [{ message: { content: JSON.stringify({ plan: "Bringing in Esther and Noa.", experts: [{ agent: "visa-sponsorship-analyst", brief: "visa" }, { agent: "cap-exempt-employer-scout", brief: "list" }, { agent: "not-a-real-agent", brief: "x" }], red_team: true }) } }] }), { status: 200 });
   }
   const sse = ['data: {"choices":[{"delta":{"content":"Hello "}}]}', 'data: {"choices":[{"delta":{"content":"Natalie"}}]}', "data: [DONE]", ""].join("\n");
   return new Response(sse, { status: 200 });
@@ -18,7 +18,7 @@ const post = (b) => new Request("http://x/api", { method: "POST", body: JSON.str
 let r = await chat(post({ agent: "resume-tailor", messages: [{ role: "user", content: "hi" }] }));
 assert.equal(await r.text(), "Hello Natalie");
 assert.equal(calls[0].model, "openai/gpt-oss-120b");
-assert.ok(calls[0].messages[0].content.includes("Rina"));
+assert.ok(calls[0].messages[0].content.includes("Rebecca"));
 
 r = await chat(post({ agent: "ats-optimization-specialist", messages: [{ role: "user", content: "hi" }] }));
 await r.text();
@@ -29,7 +29,7 @@ assert.equal(r.status, 400);
 
 r = await team(post({ messages: [{ role: "user", content: "Best visa path?" }] }));
 const t = await r.text();
-assert.ok(t.startsWith("**Plan:** Bringing in Ilan and Noa."));
+assert.ok(t.startsWith("**Plan:** Bringing in Esther and Noa."));
 const sys = calls[calls.length - 1].messages[0].content;
 assert.ok(sys.includes('expert id="visa-sponsorship-analyst"') && sys.includes('expert id="red-team-reviewer"') && !sys.includes("not-a-real-agent"));
 console.log("team system prompt chars:", sys.length);
