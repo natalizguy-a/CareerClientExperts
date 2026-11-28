@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How this team was built · Career & Client Experts</title><link rel="icon" href="/favicon.svg">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#14161a,#eef0f4);--soft:light-dark(#5b6270,#a3abb8);--line:light-dark(#e2e5ea,#2a2f38);--card:light-dark(#fff,#181b21);--bg:light-dark(#f4f5f8,#0e1014)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif}
+main{max-width:900px;margin:0 auto;padding:32px 20px 64px}h1{font-size:34px;line-height:1.1;margin:0 0 8px}h2{margin:32px 0 8px}
+.lede{color:var(--soft);font-size:18px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:12px 0}
+ol li{margin:6px 0}a{color:#0a84ff}table{border-collapse:collapse;width:100%;font-size:14.5px}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13px;margin:2px}
+</style></head><body><main>
+<p><a href="/">← Back to the team</a></p>
+<h1>How this AI expert team was built</h1>
+<p class="lede">ISM 6427C Business Innovation with AI (FAU, Fall 2026), In-Class Assignment Ch 4 &amp; 5: "Build your Agent Team". Built by Natalie with Claude Code, following Dr. Lee's "Build Synthetic Employees" process.</p>
+<div class="card"><b>The business problem.</b> One person, two goals at once: (A) land a marketing role at a hi-tech company or an H-1B cap-exempt employer in Cambridge / Boston that supports OPT → STEM OPT → H-1B, and (B) win clients for JD Digital Marketing. Each goal needs a dozen specialists. This repository gives her 27 of them.</div>
+<h2>The process, step by step</h2>
+<ol>
+<li><b>Research first.</b> Claude researched the use case from primary sources (DHS, USCIS, E-Verify, Federal Register, Mass.gov, university international offices) and saved it in <code>docs/</code>: one file per topic plus a README index.</li>
+<li><b>Decide the roles.</b> An expert roster with a one-line job for each agent and the skills they share: <code>docs/expert-roster.md</code>.</li>
+<li><b>Build the agents and skills.</b> 27 project subagents in <code>.claude/agents/</code> and 25 shared skills in <code>.claude/skills/</code>, built from the official Claude Code docs on subagents and skills, plus a <code>CLAUDE.md</code> that explains the team.</li>
+<li><b>An orchestrator and a meta agent.</b> Maya (orchestrator) plans work in waves and runs experts in parallel; Theo (agent-builder) builds and improves the agents.</li>
+<li><b>Knowledge for every agent.</b> <code>knowledge/&lt;agent&gt;/docs</code> (sourced notes) and <code>examples/</code> (worked examples). Every agent reads its folder before answering.</li>
+<li><b>Brains and personalities.</b> opus for hard reasoning and costly mistakes, sonnet for everyday work, haiku for small jobs, plus a name and a voice for each: <code>docs/agent-brains.md</code>.</li>
+<li><b>Example prompts.</b> <code>docs/how-to-talk-to-your-experts.md</code>.</li>
+<li><b>This web app.</b> React in <code>web/</code>, a sidebar with every expert, a chat with each, and "Ask the whole team", which routes through the orchestrator. AI calls run only in Netlify Functions, on the free Groq API, so the key never reaches the browser.</li>
+<li><b>Deployed on Netlify</b> from GitHub; every push to <code>main</code> redeploys.</li>
+</ol>
+<h2>The two divisions</h2>
+<div class="card"><b>Job search (A).</b> <span class="pill">Visa &amp; sponsorship</span><span class="pill">Cap-exempt scout</span><span class="pill">Hi-tech scout</span><span class="pill">Job matcher</span><span class="pill">Referral mapper</span><span class="pill">Israeli &amp; alumni network</span><span class="pill">Referral outreach</span><span class="pill">Resume tailor</span><span class="pill">Cover letters</span><span class="pill">ATS</span><span class="pill">Pipeline manager</span><span class="pill">Interview coach</span><span class="pill">LinkedIn brand</span></div>
+<div class="card"><b>JD Digital Marketing clients (B).</b> <span class="pill">Hiring-signal detector</span><span class="pill">Startup &amp; tech</span><span class="pill">Education programs</span><span class="pill">Local business</span><span class="pill">Decision-maker finder</span><span class="pill">Outreach sequences</span><span class="pill">Offers &amp; proposals</span><span class="pill">Sales call coach</span></div>
+<div class="card"><b>Team &amp; quality.</b> <span class="pill">Orchestrator</span><span class="pill">Agent builder (meta)</span><span class="pill">Red team</span><span class="pill">KPI analyst</span><span class="pill">UI designer (Sable)</span><span class="pill">UX designer (Wren)</span></div>
+<h2>Rules the team never breaks</h2>
+<table><tr><th>Rule</th><th>Why</th></tr>
+<tr><td>Agents prepare; Natalie submits and sends</td><td>No automated applications or LinkedIn messages</td></tr>
+<tr><td>Immigration answers cite sources and dates, and say final or proposed</td><td>Rules changed many times in 2025–2026</td></tr>
+<tr><td>No invented experience, numbers, prices or contacts</td><td>Honesty in resumes and proposals</td></tr>
+<tr><td>Real contacts and trackers stay private</td><td>This repository is public</td></tr></table>
+<h2>Links</h2>
+<p><a href="https://github.com/natalizguy-a/CareerClientExperts">Source code on GitHub</a> · <a href="https://code.claude.com/docs/en/sub-agents">Claude Code subagents</a> · <a href="https://code.claude.com/docs/en/skills">Claude Code skills</a> · <a href="https://console.groq.com/docs">Groq API docs</a> · <a href="https://docs.netlify.com/">Netlify docs</a> · <a href="https://cognitioneconomy.net/">The Cognition Economy</a></p>
+</main></body></html>

@@ -1,0 +1,26 @@
+{
+  "name": "career-client-experts-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chat with Natalie's 27-agent career + JD client team. AI calls run in Netlify Functions on the free Groq API.",
+  "scripts": {
+    "team": "node scripts/build-team.mjs",
+    "dev": "npm run team && vite",
+    "build": "npm run team && vite build",
+    "preview": "vite preview",
+    "test": "npm run build && node scripts/test-functions.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "gray-matter": "^4.0.3",
+    "vite": "^7.0.0"
+  }
+}
